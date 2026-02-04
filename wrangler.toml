@@ -1,0 +1,12 @@
+# Cloudflare Pages build configuration
+
+# Build command
+build:
+  command: npm install && npm run build
+  
+# Output directory
+publish: .
+
+# Environment variables (if needed)
+environment:
+  NODE_VERSION: 18
